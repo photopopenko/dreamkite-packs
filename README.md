@@ -13,4 +13,4 @@
 - Платные премиум-темы сюда не кладите: репозиторий публичный.
 
 ## Хостинг
-Cloudflare Worker `dreamkite-packs`, адрес `packs.aigraphicdesigne.com` (зашит в проданные программы — не менять). Публикация = сохранение в `main`.
+Cloudflare Worker `dreamkite-packs`, адрес `packs.aigraphicdesigne.com` (зашит в проданные программы — не менять). Публикация = сохранение в `main`. Домен прописан в `wrangler.jsonc` (`routes`), привязывается сам при публикации.

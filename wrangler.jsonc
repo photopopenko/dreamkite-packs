@@ -1,5 +1,8 @@
 {
   "name": "dreamkite-packs",
   "compatibility_date": "2026-09-01",
-  "assets": { "directory": "." }
+  "assets": { "directory": "." },
+  // Own address, attached by the deploy itself. workers_dev stays on as a spare address.
+  "routes": [{ "pattern": "packs.aigraphicdesigne.com", "custom_domain": true }],
+  "workers_dev": true
 }
